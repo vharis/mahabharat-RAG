@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Streamlit
+.streamlit/
+
+# Chat history (runtime data, not source)
+chat_history.db
+
+# macOS
+.DS_Store
+
+# FAISS vector index (too large for git; rebuild locally with build_index.py)
+Mahabhararta_KMGanguli/
